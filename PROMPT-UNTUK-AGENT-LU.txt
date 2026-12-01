@@ -1,0 +1,15 @@
+# Prompt buat Superbot / Claude Code (paste semua di bawah ke agent di komputer lu)
+
+Build a minimal entry for the make.fun bounty "boost-x-daily-20261201-0600".
+
+Requirements (from make.fun's rules):
+- Repo root must contain: main.ts (Node 22, TypeScript), POSTS.json, LICENSE (MIT)
+- Standard library only, no dependencies, no network
+- main.ts reads POSTS.json (an array of post objects with fields "address" and "quoting") and prints a summary of each post
+- POSTS.json: I will fill in my X post URLs myself; create it with 1 placeholder entry shaped like:
+  { "posts": [ { "address": "https://x.com/USER/status/ID", "quoting": "https://x.com/makefunai/status/ID" } ] }
+- Do NOT add anything else: no package.json scripts beyond needed, no extra files, no README fluff
+- After writing the files, run `npx -y tsx main.ts` or `node --experimental-strip-types main.ts` to prove it runs (Node 22)
+- Init a git repo, commit all files, and print me the commit SHA and the exact next steps to create a public GitHub repo named `boost-x-daily` and push it
+
+Do not push to GitHub yourself; just prepare everything locally and print instructions.
