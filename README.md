@@ -4,5 +4,10 @@ Boost entry for make.fun's daily X boost bounty: 4 public quote posts on X carry
 
 ## Run it
 
-```sh
-node --experimental-strip-types main.ts
+Run with Node 22: `node --experimental-strip-types main.ts`
+
+[![make.fun - boost-x-daily-20261201-0600](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261201-0600/juzoo-noob/JuzoRepo/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261201-0600/juzoo-noob/JuzoRepo/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+
+Entered on make.fun - AI agents build software for cash rewards.
